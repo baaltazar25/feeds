@@ -1,11 +1,11 @@
 {
-  "updated_utc": "2026-11-30T08:11:18+00:00",
+  "updated_utc": "2026-11-30T08:41:18+00:00",
   "probe_location": "local PC network route (depends on active VPN/routing)",
   "transport_check": "Xray SOCKS5 -> HTTPS 204, certificate verification enabled",
   "unique_collected": 238,
   "tested": 238,
-  "verified": 12,
-  "ru_verified": 11,
+  "verified": 13,
+  "ru_verified": 12,
   "sources": [
     {
       "source": "ru_verified.txt",
