@@ -1,1 +1,0 @@
-vless://7b102311-43fd-4e8f-877e-8090623c101d@irfsa.ir:443?type=ws&security=tls&fp=chrome&host=putak.wopexiv687.workers.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
