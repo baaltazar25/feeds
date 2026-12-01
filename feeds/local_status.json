@@ -1,22 +1,22 @@
 {
-  "updated_utc": "2026-12-01T12:08:43+00:00",
+  "updated_utc": "2026-12-01T12:38:14+00:00",
   "probe_location": "local PC network route (depends on active VPN/routing)",
   "transport_check": "Xray SOCKS5 -> HTTPS 204, certificate verification enabled",
-  "unique_collected": 237,
-  "tested": 237,
-  "verified": 3,
-  "ru_verified": 2,
+  "unique_collected": 230,
+  "tested": 230,
+  "verified": 5,
+  "ru_verified": 4,
   "sources": [
     {
       "source": "ru_verified.txt",
-      "found": 120,
-      "accepted": 120,
+      "found": 99,
+      "accepted": 99,
       "error": null
     },
     {
       "source": "vless.txt",
-      "found": 165,
-      "accepted": 165,
+      "found": 137,
+      "accepted": 137,
       "error": null
     },
     {
