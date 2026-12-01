@@ -1,74 +1,74 @@
 {
-  "updated_utc": "2026-11-30T23:40:42+00:00",
+  "updated_utc": "2026-12-01T12:12:34+00:00",
   "runner_location": "GitHub-hosted runner (not guaranteed Russia)",
-  "unique_collected": 1933,
+  "unique_collected": 2077,
   "tested": 240,
-  "verified": 165,
-  "ru_verified": 120,
-  "ru_whitelist_verified": 69,
-  "reality_verified": 92,
+  "verified": 137,
+  "ru_verified": 99,
+  "ru_whitelist_verified": 58,
+  "reality_verified": 67,
   "verified_by_transport": {
-    "tcp": 101,
-    "xhttp": 17,
-    "ws": 19,
-    "raw": 4,
-    "grpc": 24
+    "xhttp": 13,
+    "tcp": 77,
+    "ws": 27,
+    "grpc": 19,
+    "raw": 1
   },
   "sources": [
     {
       "name": "RUVPN-whitelist-CIDR",
       "group": "ru_whitelist",
-      "fetched_links": 145,
+      "fetched_links": 147,
       "parsed_links": 143,
       "error": null
     },
     {
       "name": "RUVPN-whitelist-SNI",
       "group": "ru_whitelist",
-      "fetched_links": 47,
-      "parsed_links": 31,
+      "fetched_links": 65,
+      "parsed_links": 51,
       "error": null
     },
     {
       "name": "PulseProxy-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 775,
-      "parsed_links": 720,
+      "fetched_links": 753,
+      "parsed_links": 699,
       "error": null
     },
     {
       "name": "wlunlocker-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 573,
-      "parsed_links": 570,
+      "fetched_links": 768,
+      "parsed_links": 742,
       "error": null
     },
     {
       "name": "RUVPN-mobile",
       "group": "ru_general",
       "fetched_links": 83,
-      "parsed_links": 79,
+      "parsed_links": 82,
       "error": null
     },
     {
       "name": "wlunlocker-blacklist",
       "group": "ru_general",
-      "fetched_links": 886,
-      "parsed_links": 680,
+      "fetched_links": 1070,
+      "parsed_links": 834,
       "error": null
     },
     {
       "name": "mehrtat-VLESS",
       "group": "global",
-      "fetched_links": 70,
-      "parsed_links": 70,
+      "fetched_links": 45,
+      "parsed_links": 45,
       "error": null
     },
     {
       "name": "imnocrew-top100",
       "group": "global",
       "fetched_links": 100,
-      "parsed_links": 94,
+      "parsed_links": 96,
       "error": null
     }
   ]
