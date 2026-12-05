@@ -1,0 +1,1 @@
+vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?type=ws&security=tls&fp=chrome&host=farsnewsir.pages.dev#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
