@@ -1,68 +1,68 @@
 {
-  "updated_utc": "2026-12-08T02:56:45+00:00",
+  "updated_utc": "2026-12-08T14:15:04+00:00",
   "runner_location": "GitHub-hosted runner (not guaranteed Russia)",
-  "unique_collected": 1890,
+  "unique_collected": 2228,
   "tested": 240,
-  "verified": 141,
-  "ru_verified": 95,
-  "ru_whitelist_verified": 24,
-  "reality_verified": 69,
+  "verified": 129,
+  "ru_verified": 87,
+  "ru_whitelist_verified": 26,
+  "reality_verified": 60,
   "verified_by_transport": {
-    "tcp": 56,
-    "xhttp": 16,
-    "ws": 50,
-    "grpc": 17,
-    "raw": 1,
-    "httpupgrade": 1
+    "tcp": 47,
+    "xhttp": 14,
+    "grpc": 10,
+    "ws": 51,
+    "raw": 3,
+    "httpupgrade": 4
   },
   "sources": [
     {
       "name": "RUVPN-whitelist-CIDR",
       "group": "ru_whitelist",
-      "fetched_links": 84,
-      "parsed_links": 84,
+      "fetched_links": 50,
+      "parsed_links": 50,
       "error": null
     },
     {
       "name": "RUVPN-whitelist-SNI",
       "group": "ru_whitelist",
-      "fetched_links": 3,
-      "parsed_links": 3,
-      "error": null
+      "fetched_links": 0,
+      "parsed_links": 0,
+      "error": "ValueError: no VLESS URIs found"
     },
     {
       "name": "PulseProxy-whitelist",
       "group": "ru_whitelist",
       "fetched_links": 778,
-      "parsed_links": 722,
+      "parsed_links": 723,
       "error": null
     },
     {
       "name": "wlunlocker-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 625,
-      "parsed_links": 622,
+      "fetched_links": 596,
+      "parsed_links": 593,
       "error": null
     },
     {
       "name": "RUVPN-mobile",
       "group": "ru_general",
-      "fetched_links": 121,
-      "parsed_links": 121,
+      "fetched_links": 105,
+      "parsed_links": 105,
       "error": null
     },
     {
       "name": "wlunlocker-blacklist",
       "group": "ru_general",
-      "fetched_links": 759,
-      "parsed_links": 572,
+      "fetched_links": 1229,
+      "parsed_links": 1041,
       "error": null
     },
     {
       "name": "mehrtat-VLESS",
       "group": "global",
-      "fetched_links": 84,
-      "parsed_links": 83,
+      "fetched_links": 60,
+      "parsed_links": 60,
       "error": null
     },
     {
