@@ -1,2 +1,2 @@
 vless://6bdb99f8-ff57-48de-bc83-f81339e95337@95.129.236.149:443?security=tls&sni=d.nehtar.ru&alpn=http%2F1.1&fp=firefox&type=ws&path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&encryption=none#4Kian-64e4f91823
-vless://45e66283-51ea-4184-8104-bef27b73b989@8cc3e3t.us12.safetunn.shop:443?type=tcp&security=reality&sni=8cc3e3t.us12.safetunn.shop&fp=firefox&pbk=7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI&sid=0fce982486ad9e62&encryption=none&flow=xtls-rprx-vision#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Secaucus%20%7C%20%5BBL%5D
+vless://0a5df297-511f-411f-91a4-b7c86caec831@94.247.142.1:443?fp=firefox&host=1fckussrnb.2eudh6nc7l.workers.dev&security=tls&sni=1fckussrnb.2eudh6nc7l.workers.dev&type=ws#4Nika-4086f3a977
