@@ -1,1 +1,0 @@
-vless://0a5df297-511f-411f-91a4-b7c86caec831@94.247.142.1:443?fp=firefox&host=1fckussrnb.2eudh6nc7l.workers.dev&security=tls&sni=1fckussrnb.2eudh6nc7l.workers.dev&type=ws#4Nika-4086f3a977
