@@ -1,26 +1,25 @@
 {
-  "updated_utc": "2026-12-12T02:52:09+00:00",
+  "updated_utc": "2026-12-12T18:00:48+00:00",
   "runner_location": "GitHub-hosted runner (not guaranteed Russia)",
-  "unique_collected": 1835,
+  "unique_collected": 1810,
   "tested": 240,
-  "verified": 104,
-  "ru_verified": 74,
-  "ru_whitelist_verified": 21,
-  "reality_verified": 41,
+  "verified": 109,
+  "ru_verified": 78,
+  "ru_whitelist_verified": 10,
+  "reality_verified": 53,
   "verified_by_transport": {
-    "ws": 34,
-    "tcp": 29,
-    "xhttp": 21,
-    "grpc": 14,
-    "raw": 3,
-    "httpupgrade": 3
+    "raw": 1,
+    "grpc": 7,
+    "xhttp": 32,
+    "ws": 30,
+    "tcp": 39
   },
   "sources": [
     {
       "name": "RUVPN-whitelist-CIDR",
       "group": "ru_whitelist",
-      "fetched_links": 48,
-      "parsed_links": 48,
+      "fetched_links": 37,
+      "parsed_links": 37,
       "error": null
     },
     {
@@ -33,43 +32,43 @@
     {
       "name": "PulseProxy-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 785,
-      "parsed_links": 730,
+      "fetched_links": 758,
+      "parsed_links": 706,
       "error": null
     },
     {
       "name": "wlunlocker-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 587,
-      "parsed_links": 584,
+      "fetched_links": 556,
+      "parsed_links": 553,
       "error": null
     },
     {
       "name": "RUVPN-mobile",
       "group": "ru_general",
-      "fetched_links": 81,
-      "parsed_links": 81,
+      "fetched_links": 115,
+      "parsed_links": 115,
       "error": null
     },
     {
       "name": "wlunlocker-blacklist",
       "group": "ru_general",
-      "fetched_links": 747,
-      "parsed_links": 576,
+      "fetched_links": 735,
+      "parsed_links": 565,
       "error": null
     },
     {
       "name": "mehrtat-VLESS",
       "group": "global",
-      "fetched_links": 31,
-      "parsed_links": 30,
+      "fetched_links": 38,
+      "parsed_links": 34,
       "error": null
     },
     {
       "name": "imnocrew-top100",
       "group": "global",
       "fetched_links": 100,
-      "parsed_links": 100,
+      "parsed_links": 99,
       "error": null
     }
   ]
