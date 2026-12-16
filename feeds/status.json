@@ -1,66 +1,66 @@
 {
-  "updated_utc": "2026-12-16T03:41:50+00:00",
+  "updated_utc": "2026-12-16T14:52:59+00:00",
   "runner_location": "GitHub-hosted runner (not guaranteed Russia)",
-  "unique_collected": 2050,
+  "unique_collected": 3624,
   "tested": 240,
-  "verified": 130,
-  "ru_verified": 83,
-  "ru_whitelist_verified": 49,
-  "reality_verified": 84,
+  "verified": 107,
+  "ru_verified": 75,
+  "ru_whitelist_verified": 56,
+  "reality_verified": 67,
   "verified_by_transport": {
-    "tcp": 90,
-    "xhttp": 8,
-    "grpc": 10,
-    "ws": 22
+    "tcp": 63,
+    "xhttp": 13,
+    "grpc": 12,
+    "ws": 19
   },
   "sources": [
     {
       "name": "RUVPN-whitelist-CIDR",
       "group": "ru_whitelist",
-      "fetched_links": 149,
-      "parsed_links": 143,
+      "fetched_links": 126,
+      "parsed_links": 116,
       "error": null
     },
     {
       "name": "RUVPN-whitelist-SNI",
       "group": "ru_whitelist",
-      "fetched_links": 7,
-      "parsed_links": 7,
+      "fetched_links": 11,
+      "parsed_links": 11,
       "error": null
     },
     {
       "name": "PulseProxy-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 755,
-      "parsed_links": 700,
+      "fetched_links": 732,
+      "parsed_links": 675,
       "error": null
     },
     {
       "name": "wlunlocker-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 618,
-      "parsed_links": 602,
+      "fetched_links": 649,
+      "parsed_links": 634,
       "error": null
     },
     {
       "name": "RUVPN-mobile",
       "group": "ru_general",
-      "fetched_links": 47,
-      "parsed_links": 42,
+      "fetched_links": 25,
+      "parsed_links": 24,
       "error": null
     },
     {
       "name": "wlunlocker-blacklist",
       "group": "ru_general",
-      "fetched_links": 937,
-      "parsed_links": 750,
+      "fetched_links": 3143,
+      "parsed_links": 2940,
       "error": null
     },
     {
       "name": "mehrtat-VLESS",
       "group": "global",
-      "fetched_links": 64,
-      "parsed_links": 63,
+      "fetched_links": 47,
+      "parsed_links": 47,
       "error": null
     },
     {
