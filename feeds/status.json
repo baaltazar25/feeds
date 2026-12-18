@@ -1,67 +1,67 @@
 {
-  "updated_utc": "2026-12-18T05:07:05+00:00",
+  "updated_utc": "2026-12-18T11:11:38+00:00",
   "runner_location": "GitHub-hosted runner (not guaranteed Russia)",
-  "unique_collected": 2003,
+  "unique_collected": 3810,
   "tested": 240,
-  "verified": 123,
-  "ru_verified": 76,
-  "ru_whitelist_verified": 14,
-  "reality_verified": 55,
+  "verified": 114,
+  "ru_verified": 66,
+  "ru_whitelist_verified": 6,
+  "reality_verified": 104,
   "verified_by_transport": {
-    "tcp": 54,
-    "xhttp": 2,
-    "ws": 65,
-    "raw": 1,
-    "grpc": 1
+    "tcp": 97,
+    "xhttp": 4,
+    "grpc": 4,
+    "ws": 6,
+    "raw": 3
   },
   "sources": [
     {
       "name": "RUVPN-whitelist-CIDR",
       "group": "ru_whitelist",
-      "fetched_links": 32,
-      "parsed_links": 32,
+      "fetched_links": 42,
+      "parsed_links": 42,
       "error": null
     },
     {
       "name": "RUVPN-whitelist-SNI",
       "group": "ru_whitelist",
-      "fetched_links": 0,
-      "parsed_links": 0,
-      "error": "ValueError: no VLESS URIs found"
+      "fetched_links": 4,
+      "parsed_links": 4,
+      "error": null
     },
     {
       "name": "PulseProxy-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 750,
-      "parsed_links": 694,
+      "fetched_links": 739,
+      "parsed_links": 683,
       "error": null
     },
     {
       "name": "wlunlocker-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 559,
-      "parsed_links": 556,
+      "fetched_links": 560,
+      "parsed_links": 557,
       "error": null
     },
     {
       "name": "RUVPN-mobile",
       "group": "ru_general",
-      "fetched_links": 139,
-      "parsed_links": 139,
+      "fetched_links": 76,
+      "parsed_links": 76,
       "error": null
     },
     {
       "name": "wlunlocker-blacklist",
       "group": "ru_general",
-      "fetched_links": 834,
-      "parsed_links": 675,
+      "fetched_links": 3325,
+      "parsed_links": 3166,
       "error": null
     },
     {
       "name": "mehrtat-VLESS",
       "group": "global",
-      "fetched_links": 81,
-      "parsed_links": 81,
+      "fetched_links": 74,
+      "parsed_links": 74,
       "error": null
     },
     {
