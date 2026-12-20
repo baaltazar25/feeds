@@ -1,39 +1,39 @@
 {
-  "updated_utc": "2026-12-19T22:58:28+00:00",
+  "updated_utc": "2026-12-20T01:50:47+00:00",
   "runner_location": "GitHub-hosted runner (not guaranteed Russia)",
-  "unique_collected": 1849,
+  "unique_collected": 1862,
   "tested": 240,
-  "verified": 82,
-  "ru_verified": 34,
-  "ru_whitelist_verified": 15,
-  "reality_verified": 61,
+  "verified": 86,
+  "ru_verified": 38,
+  "ru_whitelist_verified": 16,
+  "reality_verified": 63,
   "verified_by_transport": {
-    "tcp": 67,
-    "xhttp": 5,
-    "grpc": 3,
     "raw": 1,
-    "ws": 6
+    "tcp": 69,
+    "xhttp": 6,
+    "ws": 9,
+    "grpc": 1
   },
   "sources": [
     {
       "name": "RUVPN-whitelist-CIDR",
       "group": "ru_whitelist",
-      "fetched_links": 61,
-      "parsed_links": 61,
+      "fetched_links": 66,
+      "parsed_links": 66,
       "error": null
     },
     {
       "name": "RUVPN-whitelist-SNI",
       "group": "ru_whitelist",
-      "fetched_links": 0,
-      "parsed_links": 0,
-      "error": "ValueError: no VLESS URIs found"
+      "fetched_links": 3,
+      "parsed_links": 3,
+      "error": null
     },
     {
       "name": "PulseProxy-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 745,
-      "parsed_links": 688,
+      "fetched_links": 749,
+      "parsed_links": 691,
       "error": null
     },
     {
@@ -60,8 +60,8 @@
     {
       "name": "mehrtat-VLESS",
       "group": "global",
-      "fetched_links": 73,
-      "parsed_links": 72,
+      "fetched_links": 77,
+      "parsed_links": 77,
       "error": null
     },
     {
