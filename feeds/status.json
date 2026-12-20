@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-12-20T18:48:15+00:00",
+  "updated_utc": "2026-12-20T22:17:36+00:00",
   "runner_location": "GitHub-hosted runner (not guaranteed Russia)",
-  "unique_collected": 1809,
+  "unique_collected": 1843,
   "tested": 240,
-  "verified": 94,
-  "ru_verified": 48,
-  "ru_whitelist_verified": 31,
-  "reality_verified": 71,
+  "verified": 86,
+  "ru_verified": 39,
+  "ru_whitelist_verified": 20,
+  "reality_verified": 64,
   "verified_by_transport": {
-    "tcp": 80,
-    "grpc": 7,
-    "raw": 2,
-    "xhttp": 2,
-    "ws": 3
+    "tcp": 71,
+    "xhttp": 3,
+    "grpc": 6,
+    "ws": 5,
+    "raw": 1
   },
   "sources": [
     {
       "name": "RUVPN-whitelist-CIDR",
       "group": "ru_whitelist",
-      "fetched_links": 47,
-      "parsed_links": 47,
+      "fetched_links": 75,
+      "parsed_links": 75,
       "error": null
     },
     {
@@ -32,36 +32,36 @@
     {
       "name": "PulseProxy-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 754,
-      "parsed_links": 696,
+      "fetched_links": 771,
+      "parsed_links": 714,
       "error": null
     },
     {
       "name": "wlunlocker-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 572,
-      "parsed_links": 569,
+      "fetched_links": 565,
+      "parsed_links": 562,
       "error": null
     },
     {
       "name": "RUVPN-mobile",
       "group": "ru_general",
-      "fetched_links": 5,
-      "parsed_links": 5,
+      "fetched_links": 6,
+      "parsed_links": 6,
       "error": null
     },
     {
       "name": "wlunlocker-blacklist",
       "group": "ru_general",
-      "fetched_links": 751,
-      "parsed_links": 592,
+      "fetched_links": 772,
+      "parsed_links": 613,
       "error": null
     },
     {
       "name": "mehrtat-VLESS",
       "group": "global",
-      "fetched_links": 76,
-      "parsed_links": 76,
+      "fetched_links": 71,
+      "parsed_links": 69,
       "error": null
     },
     {
