@@ -1,25 +1,25 @@
 {
-  "updated_utc": "2026-12-22T07:01:14+00:00",
+  "updated_utc": "2026-12-22T14:56:56+00:00",
   "runner_location": "GitHub-hosted runner (not guaranteed Russia)",
-  "unique_collected": 1950,
+  "unique_collected": 1943,
   "tested": 240,
-  "verified": 91,
-  "ru_verified": 43,
-  "ru_whitelist_verified": 27,
-  "reality_verified": 68,
+  "verified": 86,
+  "ru_verified": 40,
+  "ru_whitelist_verified": 23,
+  "reality_verified": 67,
   "verified_by_transport": {
-    "tcp": 73,
-    "xhttp": 4,
-    "grpc": 5,
-    "ws": 8,
+    "tcp": 75,
+    "grpc": 4,
+    "xhttp": 1,
+    "ws": 5,
     "raw": 1
   },
   "sources": [
     {
       "name": "RUVPN-whitelist-CIDR",
       "group": "ru_whitelist",
-      "fetched_links": 60,
-      "parsed_links": 60,
+      "fetched_links": 25,
+      "parsed_links": 25,
       "error": null
     },
     {
@@ -32,15 +32,15 @@
     {
       "name": "PulseProxy-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 798,
-      "parsed_links": 739,
+      "fetched_links": 783,
+      "parsed_links": 730,
       "error": null
     },
     {
       "name": "wlunlocker-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 561,
-      "parsed_links": 558,
+      "fetched_links": 556,
+      "parsed_links": 553,
       "error": null
     },
     {
