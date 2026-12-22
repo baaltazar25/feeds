@@ -1,23 +1,25 @@
 {
-  "updated_utc": "2026-12-21T17:52:16+00:00",
+  "updated_utc": "2026-12-22T00:25:31+00:00",
   "runner_location": "GitHub-hosted runner (not guaranteed Russia)",
-  "unique_collected": 1942,
+  "unique_collected": 1962,
   "tested": 240,
-  "verified": 85,
-  "ru_verified": 37,
-  "ru_whitelist_verified": 19,
-  "reality_verified": 68,
+  "verified": 93,
+  "ru_verified": 45,
+  "ru_whitelist_verified": 26,
+  "reality_verified": 59,
   "verified_by_transport": {
-    "tcp": 77,
-    "raw": 2,
-    "ws": 6
+    "tcp": 66,
+    "grpc": 4,
+    "ws": 13,
+    "xhttp": 9,
+    "raw": 1
   },
   "sources": [
     {
       "name": "RUVPN-whitelist-CIDR",
       "group": "ru_whitelist",
-      "fetched_links": 25,
-      "parsed_links": 25,
+      "fetched_links": 64,
+      "parsed_links": 64,
       "error": null
     },
     {
@@ -30,8 +32,8 @@
     {
       "name": "PulseProxy-whitelist",
       "group": "ru_whitelist",
-      "fetched_links": 778,
-      "parsed_links": 721,
+      "fetched_links": 816,
+      "parsed_links": 756,
       "error": null
     },
     {
@@ -58,15 +60,15 @@
     {
       "name": "mehrtat-VLESS",
       "group": "global",
-      "fetched_links": 79,
-      "parsed_links": 79,
+      "fetched_links": 59,
+      "parsed_links": 58,
       "error": null
     },
     {
       "name": "imnocrew-top100",
       "group": "global",
       "fetched_links": 100,
-      "parsed_links": 100,
+      "parsed_links": 99,
       "error": null
     }
   ]
